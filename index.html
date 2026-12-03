@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Eines obertes</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-26 -26 52 52%22 fill=%22none%22%3E%3Cpath d=%22M13.0 1.1 A13 13 0 1 1 5.5 -11.8%22 fill=%22none%22 stroke=%22%233e63dd%22 stroke-width=%225%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M12.0 12.0 L15.6 15.6%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0.0 17.0 L0.0 22.0%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M-12.0 12.0 L-15.6 15.6%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M-17.0 0.0 L-22.0 0.0%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M-12.0 -12.0 L-15.6 -15.6%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M0.0 -17.0 L0.0 -22.0%22 stroke=%22%233e63dd%22 stroke-width=%226%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<meta name="description" content="Eines obertes és un espai per pujar eines que ajuden en diversos projectes a persones del dia a dia.">
+<style>
+/* Disseny: Radix Themes (accent indigo, grisos slate, radi medium) */
+:root {
+  --font: system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px; --space-7: 40px; --space-8: 48px; --space-9: 64px;
+  --radius-2: 4px; --radius-3: 6px; --radius-4: 8px; --radius-5: 12px;
+  --font-size-1: 12px; --font-size-2: 14px; --font-size-3: 16px; --font-size-4: 18px; --font-size-5: 20px; --font-size-6: 24px; --font-size-7: 28px; --font-size-8: 35px; --font-size-9: 60px;
+  --line-height-2: 20px; --line-height-3: 24px; --line-height-4: 26px; --line-height-5: 28px; --line-height-6: 30px; --line-height-7: 36px; --line-height-8: 40px; --line-height-9: 60px;
+  --gray-1:#fcfcfd; --gray-2:#f9f9fb; --gray-3:#f0f0f3; --gray-4:#e8e8ec; --gray-5:#e0e1e6; --gray-6:#d9d9e0; --gray-7:#cdced6; --gray-8:#b9bbc6; --gray-9:#8b8d98; --gray-11:#60646c; --gray-12:#1c2024;
+  --accent-2:#f7f9ff; --accent-3:#edf2fe; --accent-4:#e1e9ff; --accent-6:#c1d0ff; --accent-8:#8da4ef; --accent-9:#3e63dd; --accent-10:#3358d4; --accent-11:#3a5bc7; --accent-12:#1f2d5c;
+  color-scheme: only light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: var(--gray-1); color: var(--gray-12); font: 400 var(--font-size-3)/var(--line-height-3) var(--font); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--accent-11); }
+:focus-visible { outline: 2px solid var(--accent-9); outline-offset: 2px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-5); }
+
+.top { border-bottom: 1px solid var(--gray-6); background: #fff; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 64px; }
+.mark { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--gray-12); text-decoration: none; }
+.mark svg { color: var(--accent-9); flex: none; }
+.wm { font-size: var(--font-size-6); line-height: 1; letter-spacing: -.01em; }
+.wm b { font-weight: 700; color: var(--gray-12); }
+.wm i { font-style: normal; font-weight: 600; color: var(--accent-9); }
+.top a.contact { display: inline-flex; align-items: center; gap: var(--space-2); height: 40px; padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--accent-3); color: var(--accent-11); font-weight: 500; text-decoration: none; }
+.top a.contact:hover { background: var(--accent-4); }
+
+main { flex: 1 0 auto; }
+.hero { padding: var(--space-9) 0 var(--space-7); }
+.eyebrow { display: inline-block; padding: 2px var(--space-2); border-radius: var(--radius-2); background: var(--accent-3); color: var(--accent-11); font-size: var(--font-size-2); font-weight: 500; margin-bottom: var(--space-4); }
+.hero h1 { font-size: var(--font-size-8); line-height: var(--line-height-8); font-weight: 700; letter-spacing: -.01em; max-width: 18ch; }
+.hero p { margin-top: var(--space-4); max-width: 62ch; color: var(--gray-11); font-size: var(--font-size-4); line-height: var(--line-height-4); }
+
+.projects { padding-bottom: var(--space-9); }
+.projects h2 { font-size: var(--font-size-6); line-height: var(--line-height-6); font-weight: 700; margin-bottom: var(--space-2); }
+.projects .sub { color: var(--gray-11); margin-bottom: var(--space-5); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: var(--space-5); }
+.card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-5); background: #fff; border: 1px solid var(--gray-6); border-radius: var(--radius-4); color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.card:hover { border-color: var(--accent-8); box-shadow: 0 0 0 1px var(--accent-8); }
+.ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-4); background: var(--accent-3); color: var(--accent-11); }
+.card h3 { font-size: var(--font-size-5); line-height: var(--line-height-5); font-weight: 700; }
+.tag { align-self: flex-start; padding: 2px var(--space-2); border-radius: var(--radius-2); background: var(--gray-3); color: var(--gray-11); font-size: var(--font-size-1); font-weight: 500; }
+.card p { color: var(--gray-11); flex: 1; }
+.go { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); height: 40px; margin-top: var(--space-2); padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--accent-9); color: #fff; font-weight: 500; }
+.card:hover .go { background: var(--accent-10); }
+.go b { font-weight: 700; }
+.go svg { flex: none; }
+.url { font-size: var(--font-size-2); color: var(--gray-9); }
+
+.foot { flex-shrink: 0; border-top: 1px solid var(--gray-6); background: #fff; padding: var(--space-6) 0; color: var(--gray-11); font-size: var(--font-size-2); line-height: var(--line-height-2); }
+.foot .copy { color: var(--gray-9); }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3) var(--space-6); }
+
+@media (max-width: 560px) {
+  .hero { padding: var(--space-7) 0 var(--space-6); }
+  .hero h1 { font-size: var(--font-size-7); line-height: var(--line-height-7); }
+  .top a.contact span { display: none; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Eines obertes, inici">
+      <svg width="40" height="40" viewBox="-26 -26 52 52" fill="none" aria-hidden="true"><path d="M13.0 1.1 A13 13 0 1 1 5.5 -11.8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M12.0 12.0 L15.6 15.6" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M0.0 17.0 L0.0 22.0" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M-12.0 12.0 L-15.6 15.6" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M-17.0 0.0 L-22.0 0.0" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M-12.0 -12.0 L-15.6 -15.6" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M0.0 -17.0 L0.0 -22.0" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>
+      <span class="wm"><b>eines</b> <i>obertes</i></span>
+    </a>
+    <a class="contact" href="mailto:info@einesobertes.cat" aria-label="Contacte: info@einesobertes.cat"><span>info@einesobertes.cat</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" style="margin-left:0"><rect x="2.5" y="4.5" width="15" height="11" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 6l7 5 7-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Eines per a la vida real</span>
+      <h1>Eines obertes per a persones del dia a dia</h1>
+      <p>Un espai per pujar eines que ajuden en diversos projectes: pensades per ser útils, fàcils d’utilitzar i obertes a tothom que en vulgui aprendre o reutilitzar-les.</p>
+    </div>
+  </section>
+
+  <section class="projects" aria-labelledby="proj-t">
+    <div class="wrap">
+      <h2 id="proj-t">Projectes actuals</h2>
+      <p class="sub">Tria un projecte per descobrir l’eina i com et pot ajudar.</p>
+      <div class="grid">
+
+        <a class="card" href="https://radio.einesobertes.cat">
+          <span class="ico" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="11" y="3" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6.5 14a8.5 8.5 0 0017 0M15 22.5V27M10.5 27h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="tag">Institut Escola Arts · Barcelona</span>
+          <h3>Radio ARTS</h3>
+          <p>Manual interactiu tècnic d’implementació d’una ràdio en un Institut Escola de Barcelona. Hi pots planificar el programa, connectar la taula de so i aprendre què fa cada botó, pas a pas.</p>
+          <span class="go"><span>Obre <b>Radio ARTS</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a class="card" href="https://acollits.cat">
+          <span class="ico" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M4 7.5A2.5 2.5 0 016.5 5h11A2.5 2.5 0 0120 7.5v6a2.5 2.5 0 01-2.5 2.5H11l-4 3.5V16h-.5A2.5 2.5 0 014 13.5v-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 11h1.5A2.5 2.5 0 0126 13.5v6a2.5 2.5 0 01-2.5 2.5H23v3.5L19 22h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="tag">Aula d’acollida</span>
+          <h3>acollits.cat</h3>
+          <p>Pàgina web amb eines per a docents i alumnes per millorar l’experiència de l’aula d’acollida.</p>
+          <span class="go"><span>Obre <b>acollits.cat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a class="card" href="https://votem.cat">
+          <span class="ico" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M5 17h20v7a2 2 0 01-2 2H7a2 2 0 01-2-2v-7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 12l5-8 5 8-5 3-5-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="tag">Eleccions del 29N · Catalunya</span>
+          <h3>Votem.cat</h3>
+          <p>Eina de reflexió del vot i de valoració del vot de les eleccions del 29N a Catalunya.</p>
+          <span class="go"><span>Obre <b>Votem.cat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Eines obertes · <span class="copy">© Francesc Bordonau</span></p>
+    <p>Contacte: <a href="mailto:info@einesobertes.cat">info@einesobertes.cat</a></p>
+  </div>
+</footer>
+</body>
+</html>
