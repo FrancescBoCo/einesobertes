@@ -56,6 +56,16 @@ main { flex: 1 0 auto; }
 .card:hover .go { background: var(--accent-10); }
 .go b { font-weight: 700; }
 .go svg { flex: none; }
+.card-group { grid-column: 1 / -1; }
+.card-group:hover { border-color: var(--gray-6); box-shadow: none; }
+.sublinks { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-3); }
+.sublinks a { display: flex; align-items: center; gap: var(--space-3); height: 100%; min-height: 64px; padding: var(--space-2) var(--space-3); border: 1px solid var(--gray-6); border-radius: var(--radius-4); color: inherit; text-decoration: none; background: var(--gray-2); transition: border-color .15s, background .15s; }
+.sublinks a:hover { border-color: var(--accent-8); background: var(--accent-3); }
+.sublinks .ico.sm { flex: none; width: 44px; height: 44px; }
+.sl-t { flex: 1; display: grid; gap: 2px; min-width: 0; }
+.sl-t b { font-size: var(--font-size-3); }
+.sl-t span { color: var(--gray-11); font-size: var(--font-size-2); line-height: var(--line-height-2); }
+.sl-go { flex: none; color: var(--accent-11); }
 .url { font-size: var(--font-size-2); color: var(--gray-9); }
 
 .foot { flex-shrink: 0; border-top: 1px solid var(--gray-6); background: #fff; padding: var(--space-6) 0; color: var(--gray-11); font-size: var(--font-size-2); line-height: var(--line-height-2); }
@@ -95,35 +105,16 @@ main { flex: 1 0 auto; }
       <p class="sub">Tria un projecte per descobrir l’eina i com et pot ajudar.</p>
       <div class="grid">
 
-        <a class="card" href="https://radio.einesobertes.cat">
-          <span class="ico" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="11" y="3" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6.5 14a8.5 8.5 0 0017 0M15 22.5V27M10.5 27h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </span>
+        <div class="card card-group">
           <span class="tag">Institut Escola Arts · Barcelona</span>
-          <h3>Radio ARTS</h3>
-          <p>Manual interactiu tècnic d’implementació d’una ràdio en un Institut Escola de Barcelona. Hi pots planificar el programa, connectar la taula de so i aprendre què fa cada botó, pas a pas.</p>
-          <span class="go"><span>Obre <b>Radio ARTS</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-
-        <a class="card" href="https://maker.einesobertes.cat">
-          <span class="ico" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 3l10 5.5v11L15 25 5 19.5v-11L15 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 8.5L15 14l10-5.5M15 14v11" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-          </span>
-          <span class="tag">Institut Escola Arts · Barcelona</span>
-          <h3>Maker Arts</h3>
-          <p>Manuals interactius de les màquines del taller: impressores 3D i talladors làser. Hi pots conèixer cada part, practicar amb la pantalla i seguir lliçons pas a pas.</p>
-          <span class="go"><span>Obre <b>Maker Arts</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-
-        <a class="card" href="https://espectacle.einesobertes.cat">
-          <span class="ico" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="4" y="6" width="22" height="18" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M10 11v8M15 11v8M20 11v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1.8" fill="currentColor"/><circle cx="15" cy="13" r="1.8" fill="currentColor"/><circle cx="20" cy="17" r="1.8" fill="currentColor"/></svg>
-          </span>
-          <span class="tag">Institut Escola Arts · Barcelona</span>
-          <h3>Espectacle</h3>
-          <p>Simulador del muntatge de so d’un espectacle a la pista: on va cada micro, piano i monitor, quins cables calen i lliçons per endollar i configurar la taula de so.</p>
-          <span class="go"><span>Obre <b>Espectacle</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
+          <h3>Projectes Arts</h3>
+          <p>Les eines que fem servir a l’Institut Escola Arts de Barcelona: ràdio, taller maker i espectacles. Cada projecte és un manual interactiu per aprendre-les pas a pas.</p>
+          <ul class="sublinks">
+            <li><a href="https://radio.einesobertes.cat"><span class="ico sm" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30" fill="none"><rect x="11" y="3" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6.5 14a8.5 8.5 0 0017 0M15 22.5V27M10.5 27h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="sl-t"><b>Radio ARTS</b><span>Planifica el programa, connecta la taula de so i aprèn què fa cada botó.</span></span><svg class="sl-go" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            <li><a href="https://maker.einesobertes.cat"><span class="ico sm" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30" fill="none"><path d="M15 3l10 5.5v11L15 25 5 19.5v-11L15 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 8.5L15 14l10-5.5M15 14v11" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="sl-t"><b>Maker Arts</b><span>Impressores 3D i talladors làser: coneix cada part i practica amb la pantalla.</span></span><svg class="sl-go" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            <li><a href="https://espectacle.einesobertes.cat"><span class="ico sm" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30" fill="none"><rect x="4" y="6" width="22" height="18" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M10 11v8M15 11v8M20 11v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="10" cy="15" r="1.8" fill="currentColor"/><circle cx="15" cy="13" r="1.8" fill="currentColor"/><circle cx="20" cy="17" r="1.8" fill="currentColor"/></svg></span><span class="sl-t"><b>Espectacle</b><span>Simulador del muntatge de so d’un espectacle a la pista, amb lliçons.</span></span><svg class="sl-go" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          </ul>
+        </div>
 
         <a class="card" href="https://lectors.einesobertes.cat">
           <span class="ico" aria-hidden="true">
