@@ -21,7 +21,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; background: var(--gray-1); color: var(--gray-12); font: 400 var(--font-size-3)/var(--line-height-3) var(--font); -webkit-font-smoothing: antialiased; }
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
 a { color: var(--accent-11); }
 :focus-visible { outline: 2px solid var(--accent-9); outline-offset: 2px; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-5); }
@@ -45,11 +45,13 @@ main { flex: 1 0 auto; }
 .projects { padding-bottom: var(--space-9); }
 .projects h2 { font-size: var(--font-size-6); line-height: var(--line-height-6); font-weight: 700; margin-bottom: var(--space-2); }
 .projects .sub { color: var(--gray-11); margin-bottom: var(--space-5); }
+.group + .group { margin-top: var(--space-8); }
+.group > h3 { font-size: var(--font-size-5); line-height: var(--line-height-5); font-weight: 700; margin-bottom: var(--space-4); }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: var(--space-5); }
 .card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-5); background: #fff; border: 1px solid var(--gray-6); border-radius: var(--radius-4); color: inherit; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
 .card:hover { border-color: var(--accent-8); box-shadow: 0 0 0 1px var(--accent-8); }
 .ico { display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-4); background: var(--accent-3); color: var(--accent-11); }
-.card h3 { font-size: var(--font-size-5); line-height: var(--line-height-5); font-weight: 700; }
+.card h4 { font-size: var(--font-size-5); line-height: var(--line-height-5); font-weight: 700; }
 .tag { align-self: flex-start; padding: 2px var(--space-2); border-radius: var(--radius-2); background: var(--gray-3); color: var(--gray-11); font-size: var(--font-size-1); font-weight: 500; }
 .card p { color: var(--gray-11); flex: 1; }
 .go { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); height: 40px; margin-top: var(--space-2); padding: 0 var(--space-4); border-radius: var(--radius-4); background: var(--accent-9); color: #fff; font-weight: 500; }
@@ -103,6 +105,8 @@ main { flex: 1 0 auto; }
     <div class="wrap">
       <h2 id="proj-t">Projectes actuals</h2>
       <p class="sub">Tria un projecte per descobrir l’eina i com et pot ajudar.</p>
+      <section class="group" aria-labelledby="g-edu">
+      <h3 id="g-edu">Educació</h3>
       <div class="grid">
 
         <a class="card" href="https://lectors.einesobertes.cat">
@@ -110,7 +114,7 @@ main { flex: 1 0 auto; }
             <img src="logo-lectors.svg" width="56" height="56" alt="">
           </span>
           <span class="tag">Primària, ESO i batxillerat</span>
-          <h3>Lectors</h3>
+          <h4>Lectors</h4>
           <p>Catàleg de llibres recomanats per nivell lector. Es poden filtrar per etapa, gènere i temes, amb una guia per al mestre i una per a l’alumne de cada títol.</p>
           <span class="go"><span>Obre <b>Lectors</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
@@ -120,19 +124,9 @@ main { flex: 1 0 auto; }
             <img src="logo-acollits.png" width="56" height="56" alt="">
           </span>
           <span class="tag">Aula d’acollida</span>
-          <h3>acollits.cat</h3>
+          <h4>acollits.cat</h4>
           <p>Pàgina web amb eines per a docents i alumnes per millorar l’experiència de l’aula d’acollida.</p>
           <span class="go"><span>Obre <b>acollits.cat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-
-        <a class="card" href="https://votem.cat">
-          <span class="ico" aria-hidden="true">
-            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M5 17h20v7a2 2 0 01-2 2H7a2 2 0 01-2-2v-7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 12l5-8 5 8-5 3-5-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-          </span>
-          <span class="tag">Eleccions del 29N · Catalunya</span>
-          <h3>Votem.cat</h3>
-          <p>Eina de reflexió del vot i de valoració del vot de les eleccions del 29N a Catalunya.</p>
-          <span class="go"><span>Obre <b>Votem.cat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
         <a class="card" href="https://guardiola.einesobertes.cat">
@@ -140,34 +134,14 @@ main { flex: 1 0 auto; }
             <img src="logo-vila-guardiola.svg" width="56" height="56" alt="" style="border-radius:12px">
           </span>
           <span class="tag">Famílies</span>
-          <h3>Vila Guardiola</h3>
+          <h4>Vila Guardiola</h4>
           <p>Joc web perquè els infants aprenguin responsabilitat, el cost de les coses i a estalviar, amb tasques, monedes i una guardiola.</p>
           <span class="go"><span>Obre <b>Vila Guardiola</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
 
-        <a class="card" href="https://chordlinks.einesobertes.cat">
-          <span class="ico" style="background:none" aria-hidden="true">
-            <svg width="56" height="56" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#1f2d5c"/><g transform="translate(17 6)"><rect x="296" y="78" width="32" height="240" rx="8" fill="#fff"/><circle cx="224" cy="318" r="104" fill="#fff"/><path d="M80 376C150 400 330 340 392 256" fill="none" stroke="#1f2d5c" stroke-width="54"/><path d="M76 380C150 402 336 340 402 248" fill="none" stroke="#ff7a6b" stroke-width="26" stroke-linecap="round"/></g></svg>
-          </span>
-          <span class="tag">Música</span>
-          <h3>ChordLinks</h3>
-          <p>Compon amb guitarra, ukelele i piano mentre aprens música: tria els acords, el ritme i escolta la teva cançó.</p>
-          <span class="go"><span>Obre <b>ChordLinks</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-
-        <a class="card" href="https://hits.einesobertes.cat">
-          <span class="ico" style="background:none" aria-hidden="true">
-            <svg width="56" height="56" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#fcdd09"/><g fill="#da121a"><rect x="3.4" y="7" width="2.8" height="10" rx="1.4"/><rect x="8.2" y="2" width="2.8" height="20" rx="1.4"/><rect x="13" y="2" width="2.8" height="20" rx="1.4"/><rect x="17.8" y="7" width="2.8" height="10" rx="1.4"/></g></svg>
-          </span>
-          <span class="tag">Joc musical</span>
-          <h3>HitsCat</h3>
-          <p>Joc per a grups: escolteu una cançó en català i col·loqueu-la a la vostra línia del temps segons l’any en què va sonar.</p>
-          <span class="go"><span>Obre <b>HitsCat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-
         <div class="card card-group">
           <span class="tag">Institut Escola Arts · Barcelona</span>
-          <h3>Projectes Arts</h3>
+          <h4>Projectes Arts</h4>
           <p>Els Projectes Arts són diversos projectes que van sorgir de les pràctiques del Màster Universitari de Formació del Professorat a l’Institut Escola Arts de Barcelona. Volíem millorar diverses realitats de l’aula i, per fer-ho, vam crear eines formatives i explicatives associades a cada projecte: ràdio, taller maker i espectacles.</p>
           <ul class="sublinks">
             <li><a href="https://radio.einesobertes.cat"><span class="ico sm" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 30 30" fill="none"><rect x="11" y="3" width="8" height="14" rx="4" stroke="currentColor" stroke-width="2"/><path d="M6.5 14a8.5 8.5 0 0017 0M15 22.5V27M10.5 27h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="sl-t"><b>Radio ARTS</b><span>Planifica el programa, connecta la taula de so i aprèn què fa cada botó.</span></span><svg class="sl-go" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
@@ -177,6 +151,44 @@ main { flex: 1 0 auto; }
         </div>
 
       </div>
+      </section>
+
+      <section class="group" aria-labelledby="g-cul">
+      <h3 id="g-cul">Cultura i participació</h3>
+      <div class="grid">
+
+        <a class="card" href="https://hits.einesobertes.cat">
+          <span class="ico" style="background:none" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#fcdd09"/><g fill="#da121a"><rect x="3.4" y="7" width="2.8" height="10" rx="1.4"/><rect x="8.2" y="2" width="2.8" height="20" rx="1.4"/><rect x="13" y="2" width="2.8" height="20" rx="1.4"/><rect x="17.8" y="7" width="2.8" height="10" rx="1.4"/></g></svg>
+          </span>
+          <span class="tag">Joc musical</span>
+          <h4>HitsCat</h4>
+          <p>Joc per a grups: escolteu una cançó en català i col·loqueu-la a la vostra línia del temps segons l’any en què va sonar.</p>
+          <span class="go"><span>Obre <b>HitsCat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a class="card" href="https://chordlinks.einesobertes.cat">
+          <span class="ico" style="background:none" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#1f2d5c"/><g transform="translate(17 6)"><rect x="296" y="78" width="32" height="240" rx="8" fill="#fff"/><circle cx="224" cy="318" r="104" fill="#fff"/><path d="M80 376C150 400 330 340 392 256" fill="none" stroke="#1f2d5c" stroke-width="54"/><path d="M76 380C150 402 336 340 402 248" fill="none" stroke="#ff7a6b" stroke-width="26" stroke-linecap="round"/></g></svg>
+          </span>
+          <span class="tag">Música</span>
+          <h4>ChordLinks</h4>
+          <p>Compon amb guitarra, ukelele i piano mentre aprens música: tria els acords, el ritme i escolta la teva cançó.</p>
+          <span class="go"><span>Obre <b>ChordLinks</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+        <a class="card" href="https://votem.cat">
+          <span class="ico" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M5 17h20v7a2 2 0 01-2 2H7a2 2 0 01-2-2v-7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 12l5-8 5 8-5 3-5-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="tag">Eleccions del 29N · Catalunya</span>
+          <h4>Votem.cat</h4>
+          <p>Eina de reflexió del vot i de valoració del vot de les eleccions del 29N a Catalunya.</p>
+          <span class="go"><span>Obre <b>Votem.cat</b></span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+
+      </div>
+      </section>
     </div>
   </section>
 </main>
